@@ -25,6 +25,12 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      - uses: actions/checkout@v4
+        with:
+          repository: Danielbsantiago/royalbotanic-lp
+          ref: aprovacao
+          path: _lp
+      - run: mkdir -p dist/royalbotanic && cp -r _lp/royalbotanic/. dist/royalbotanic/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
