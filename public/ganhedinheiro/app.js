@@ -93,6 +93,12 @@
   });
   // A compra NÃO é disparada aqui: quem confirma o pagamento é a plataforma (ver README).
 
+  // ---------- Comparação antes/depois ----------
+  const comparar = document.querySelector('.comparar');
+  const controle = comparar?.querySelector('input');
+  controle?.addEventListener('input', () => comparar.style.setProperty('--p', `${controle.value}%`));
+  controle?.addEventListener('change', () => enviar('comparar_foto', {}, { nome: 'CompararFoto' }), { once: true });
+
   // ---------- Barra fixa do celular ----------
   const barra = document.querySelector('.barra');
   if (barra && 'IntersectionObserver' in window) {
