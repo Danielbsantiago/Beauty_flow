@@ -43,6 +43,7 @@ header{display:flex;justify-content:space-between;align-items:center;padding-blo
 .menu>p,.faz .menu>p{margin:20px auto 0;text-align:center;color:var(--claro);font-weight:600;font-size:15px}
 @container (max-width:340px){.menu li{grid-template-columns:42px minmax(0,1fr) auto;gap:9px;font-size:15.5px}.menu li img{width:42px;height:42px}.menu li b{font-size:20px}}
 /* experimente */
+.abas{display:none}
 .pra{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;border:0;margin:36px 0 22px;padding:0}.pra label{cursor:pointer;position:relative;display:block;font-weight:600}.pra input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
 .pra img{aspect-ratio:3/2;height:auto;border-radius:14px;border:3px solid transparent;margin-bottom:7px}.pra input:checked+img{border-color:var(--rosa)}.pra input:focus-visible+img{outline:3px solid var(--claro);outline-offset:2px}
 .cam{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;max-width:620px}.cam label{font-weight:600}.cam input{display:block;width:100%;height:56px;margin-top:7px;padding:0 16px;border:1.5px solid #7B6852;border-radius:12px;background:var(--preto);color:var(--claro);font:500 19px Figtree,sans-serif}
@@ -51,19 +52,17 @@ header{display:flex;justify-content:space-between;align-items:center;padding-blo
 .msg{background:var(--claro);color:#241A1B;border-radius:20px 20px 20px 5px;padding:20px 22px;white-space:pre-line;font-size:18px}.res .bt{width:100%;margin-top:18px}.res [role=status]{min-height:26px;margin-top:10px;font-size:15px;color:var(--leve)}
 .nota{max-width:none;margin-top:26px;font-size:15px;color:var(--leve)}
 /* o que ela faz */
-.faz{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5.5vw,84px);align-items:center}.faz+.faz{margin-top:clamp(56px,8vw,110px)}.faz h3{font-size:clamp(29px,3.1vw,41px);color:var(--tit)}.faz p{margin-top:14px;font-size:19px;color:var(--leve)}
-.inv>:first-child{order:2}.inv{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.faz{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5.5vw,84px);align-items:center}.tres{display:grid;gap:clamp(24px,3vw,38px)}.faz h3{font-size:clamp(26px,2.5vw,33px);color:var(--tit)}.faz p{margin-top:9px;font-size:18px;color:var(--leve)}
 .ad{position:relative;aspect-ratio:1/.86;border-radius:22px;overflow:hidden;--x:50%}.ad img{position:absolute;inset:0}.ad .or{clip-path:inset(0 calc(100% - var(--x)) 0 0)}.ad::after{content:"";position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--ouro);pointer-events:none}
 .ad span{position:absolute;bottom:14px;padding:6px 14px;border-radius:99px;font-weight:700;font-size:15px;background:#0D0A0Bdd}.ad .s1{left:14px}.ad .s2{right:14px;background:var(--rosa);color:#2B0716}
 .ad input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}.ad i{position:absolute;z-index:1;top:50%;left:var(--x);width:48px;height:48px;margin:-24px;border-radius:50%;background:var(--metal);color:#1B1208;display:grid;place-items:center;font:700 20px Figtree;pointer-events:none}.ad:focus-within{outline:3px solid var(--rosa);outline-offset:3px}
-.conv{background:var(--preto);border:1px solid var(--linha);border-radius:22px;padding:clamp(20px,3vw,38px);display:grid;gap:18px}.conv .msg{max-width:92%}.conv .fake{justify-self:end;box-shadow:none}
 /* dúvidas e acesso */
 .du{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,5vw,80px)}details{border-bottom:1px solid var(--linha)}summary{cursor:pointer;font-weight:600;font-size:19px;line-height:1.35;padding:20px 38px 20px 0;list-style:none;position:relative}summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:4px;top:13px;font-size:28px;font-weight:400;color:var(--rosa)}details[open] summary::after{content:"–"}details p{padding-bottom:22px;color:var(--leve)}
 .fim{position:relative;isolation:isolate;overflow:hidden}.fim>img{position:absolute;inset:0 0 0 auto;width:62%;z-index:-2}.fim::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0D0A0B 40%,#0D0A0B99 72%,#0D0A0B33)}
 .fim div{max-width:560px}.fim p{font-size:19px;margin:18px 0 28px}.fim [role=status]{font-size:16px;margin:14px 0 0;min-height:26px}
 footer{padding-block:28px;font-size:15px;color:var(--leve)}
-@media(max-width:860px){.ab,.faz,.inv,.du{grid-template-columns:minmax(0,1fr)}.inv>:first-child{order:0}.cena{max-width:480px;width:100%;margin:auto}.res{grid-template-columns:repeat(2,minmax(0,1fr))}.res>:last-child{grid-column:1/-1}.faz>div:not(.ad){max-width:none;width:100%}.ab p{max-width:52ch}.fim>img{width:100%;height:50%;inset:0 0 auto}.fim::before{background:linear-gradient(#0D0A0B22,#0D0A0B 48%)}section.fim{padding-top:250px}}
-@media(max-width:560px){.cena .a{margin-top:3%}.cam{gap:12px;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}.cam #preco{font-size:22px;padding:0 12px}.bt.gr{width:100%}.ab p{margin:16px 0 22px}.pra{grid-template-columns:repeat(2,minmax(0,1fr))}.res{grid-template-columns:minmax(0,1fr);gap:36px}.res .arte{max-width:300px}.fake{padding:12px 18px}}
+@media(max-width:860px){.ab,.faz,.du{grid-template-columns:minmax(0,1fr)}.cena{max-width:480px;width:100%;margin:auto}.res{grid-template-columns:repeat(2,minmax(0,1fr))}.res>:last-child{grid-column:1/-1}.faz>div:not(.ad){max-width:none;width:100%}.ab p{max-width:52ch}.fim>img{width:100%;height:50%;inset:0 0 auto}.fim::before{background:linear-gradient(#0D0A0B22,#0D0A0B 48%)}section.fim{padding-top:250px}}
+@media(max-width:560px){.cena .a{margin-top:3%}.cam{gap:12px;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}.cam #preco{font-size:22px;padding:0 12px}.bt.gr{width:100%}.ab p{margin:16px 0 22px}#experimente .sub{margin-top:10px;font-size:17px}.pra{gap:8px;margin:20px 0 14px}.pra img{aspect-ratio:1;border-radius:12px;margin-bottom:4px}.pra label{font-size:13px;line-height:1.2;text-align:center}.abas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:16px 0 14px;padding:4px;border-radius:99px;background:var(--preto)}.abas button{min-height:44px;border:0;border-radius:99px;background:none;color:var(--claro);font:600 16px Figtree,sans-serif;cursor:pointer}.abas [aria-pressed=true]{background:var(--rosa);color:#2B0716}.res{grid-template-columns:minmax(0,1fr);margin-top:0}.res>div{display:none}.res[data-t="0"]>:nth-child(1),.res[data-t="1"]>:nth-child(2),.res[data-t="2"]>:nth-child(3){display:block;grid-column:auto}.res h3{display:none}.res .arte{width:230px;margin:auto}#experimente .nota{margin-top:16px;text-align:center}.fake{padding:12px 18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ico" viewBox="0 0 24 24"><path d="M12 15V3M7.5 7.5 12 3l4.500 4.500M5 12v8h14v-8"/></symbol></svg>
@@ -71,28 +70,25 @@ footer{padding-block:28px;font-size:15px;color:var(--leve)}
 <div class="ab w"><div><h1>Ganhe dinheiro com o que você faz de melhor.</h1>
 <p>Coloque a foto e o valor do seu produto. A nossa ferramenta faz o resto: melhora a foto, cria o cardápio e escreve o texto. Depois é só compartilhar e esperar as encomendas chegarem.</p>
 <a class="bt gr" href="#acesso">Quero usar a ferramenta</a><small>Abre em breve.</small></div>
-<div class="cena"><figure class="a"><img src="n/lasanha-original.webp" width="640" height="590" alt="Foto comum de celular de uma travessa de lasanha"><div>Foto e valor<b>R$ 70</b></div></figure>
-<div class="b arte"><div class="ft"><img src="n/lasanha.webp" width="1000" height="922" alt="A mesma lasanha com a foto melhorada, na arte pronta"></div><div class="tx"><div class="no">Lasanha bolonhesa</div><div class="pr">R$ 70</div></div></div>
+<div class="cena"><figure class="a"><img src="n/lasanha-foto.webp" width="330" height="330" alt="Foto comum de celular de uma travessa de lasanha"><div>Foto e valor<b>R$ 70</b></div></figure>
+<div class="b arte"><div class="ft"><img src="n/lasanha-480.webp" srcset="n/lasanha-480.webp 480w, n/lasanha-800.webp 800w" sizes="(max-width:860px) 420px, 520px" width="800" height="738" fetchpriority="high" alt="A mesma lasanha com a foto melhorada, na arte pronta"></div><div class="tx"><div class="no">Lasanha bolonhesa</div><div class="pr">R$ 70</div></div></div>
 <div class="fake" aria-hidden="true"><svg><use href="#ico"/></svg>Compartilhar</div></div></div>
 <main>
 <section class="w car" id="experimente"><h2>Você coloca a foto e o valor. Veja o resto acontecer.</h2><p class="sub">Escolha um prato, mude o nome e o valor.</p>
 <fieldset class="pra" aria-label="Escolha um prato" id="pratos"></fieldset>
 <div class="cam"><label>Produto<input id="nome" maxlength="28" autocomplete="off" value="Lasanha bolonhesa"></label><label>Valor (R$)<input id="preco" inputmode="decimal" maxlength="8" autocomplete="off" value="70"></label></div>
-<div class="res"><div><h3>Foto pronta para postar</h3><div class="arte"><div class="ft"><img id="foto" src="n/lasanha.webp" width="1000" height="922" alt="Prato escolhido, na arte pronta"></div><div class="tx"><div class="no" data-v="nome"></div><div class="pr" data-v="preco"></div><div class="pe">Aceito encomendas</div></div></div></div>
+<div class="abas" role="group" aria-label="Ver resultado"><button aria-pressed="true">Arte</button><button aria-pressed="false">Cardápio</button><button aria-pressed="false">Texto</button></div>
+<div class="res" data-t="0"><div><h3>Foto pronta para postar</h3><div class="arte"><div class="ft"><img id="foto" src="n/lasanha-480.webp" srcset="n/lasanha-480.webp 480w, n/lasanha-800.webp 800w" sizes="(max-width:560px) 380px, 520px" width="800" height="738" loading="lazy" alt="Prato escolhido, na arte pronta"></div><div class="tx"><div class="no" data-v="nome"></div><div class="pr" data-v="preco"></div><div class="pe">Aceito encomendas</div></div></div></div>
 <div><h3>Seu cardápio</h3><div class="menu"><h4>Cardápio da semana</h4><ul id="itens"></ul><p>Encomende pelo WhatsApp</p></div></div>
 <div><h3>Seu texto</h3><div class="msg" id="texto"></div><button class="bt sh" id="enviar"><svg aria-hidden="true"><use href="#ico"/></svg>Compartilhar</button><p role="status" id="aviso1"></p></div></div>
 <p class="nota">Demonstração com fotos e valores de exemplo. Aqui, o botão compartilha só o texto.</p></section>
 
 <section class="w"><h2 style="margin-bottom:clamp(36px,5vw,64px)">Você cozinha. Ela cuida da divulgação.</h2>
-<div class="faz"><div class="ad" id="ad"><img src="n/lasanha.webp" width="1000" height="922" loading="lazy" alt="Lasanha com a foto melhorada"><img class="or" src="n/lasanha-original.webp" width="640" height="590" loading="lazy" alt="A mesma lasanha na foto original"><span class="s1">Sua foto</span><span class="s2">Foto melhorada</span><i aria-hidden="true">↔</i><input type="range" id="corte" min="4" max="96" value="50" aria-label="Comparar a foto original com a melhorada"></div>
-<div><h3>Sua foto fica bonita como o seu prato</h3><p>Tirou com o celular, na cozinha mesmo? Serve. A ferramenta melhora a luz, a cor e a nitidez. A comida continua sendo a sua.</p></div></div>
-<div class="faz inv"><div><h3>Seu cardápio fica pronto sem você desenhar nada</h3><p>Os seus produtos aparecem com foto, nome e valor, em um cardápio bonito para mandar aos clientes.</p></div>
-<div class="menu"><h4>Doces e tortas</h4><ul><li><img src="n/bolo.webp" width="800" height="666" loading="lazy" alt=""><span>Bolo de morango</span><b>R$ 95</b></li><li><img src="n/torta.webp" width="800" height="677" loading="lazy" alt=""><span>Torta de limão</span><b>R$ 65</b></li><li><img src="n/pudim.webp" width="600" height="600" loading="lazy" alt=""><span>Pudim de leite</span><b>R$ 45</b></li></ul><p>Encomende pelo WhatsApp</p></div></div>
-<div class="faz"><div class="conv"><div class="msg">Hoje tem escondidinho de carne seca, feito em casa. 😋
-Sai por R$ 58.
-Quer que eu separe o seu?</div><div class="fake" aria-hidden="true"><svg><use href="#ico"/></svg>Compartilhar</div></div>
-<div><h3>O texto já vem escrito. Você só compartilha.</h3><p>Acabou a dúvida do que escrever. Confira, toque em compartilhar e mande para o Status, os grupos e os seus clientes.</p></div></div>
-<p class="nota" style="margin-top:44px">Imagens ilustrativas, feitas com fotos de banco de imagens.</p></section>
+<div class="faz"><div class="ad" id="ad"><img src="n/lasanha-480.webp" srcset="n/lasanha-480.webp 480w, n/lasanha-800.webp 800w" sizes="(max-width:860px) 92vw, 600px" width="800" height="738" loading="lazy" alt="Lasanha com a foto melhorada"><img class="or" src="n/lasanha-crua.webp" width="640" height="590" loading="lazy" alt="A mesma lasanha na foto original"><span class="s1">Sua foto</span><span class="s2">Foto melhorada</span><i aria-hidden="true">↔</i><input type="range" id="corte" min="4" max="96" value="50" aria-label="Comparar a foto original com a melhorada"></div>
+<div class="tres"><div><h3>Sua foto fica bonita como o seu prato</h3><p>Pode ser a do celular, tirada na cozinha. A ferramenta melhora a luz, a cor e a nitidez. A comida continua sendo a sua.</p></div>
+<div><h3>Seu cardápio fica pronto</h3><p>Seus produtos com foto, nome e valor, sem você desenhar nada.</p></div>
+<div><h3>O texto já vem escrito</h3><p>Confira, toque em compartilhar e mande para o Status, os grupos e os seus clientes.</p></div></div></div>
+<p class="nota" style="margin-top:28px">Imagens ilustrativas, feitas com fotos de banco de imagens.</p></section>
 
 <section class="w car du"><h2>Ficou com dúvida?</h2><div>
 <details open><summary>Preciso entender de computador ou de design?</summary><p>Não. Se você sabe mandar uma foto pelo WhatsApp, consegue usar.</p></details>
@@ -102,23 +98,24 @@ Quer que eu separe o seu?</div><div class="fake" aria-hidden="true"><svg><use hr
 <details><summary>As encomendas são garantidas?</summary><p>Não. A ferramenta deixa a sua divulgação pronta. As vendas dependem também do seu produto, do valor, da sua região e do atendimento.</p></details>
 <details><summary>Quando abre e quanto custa?</summary><p>Ainda vamos definir a data e o preço. Quem estiver na lista recebe o aviso primeiro, sem compromisso de compra.</p></details></div></section>
 
-<section class="w fim" id="acesso"><img src="n/bolo.webp" width="800" height="666" loading="lazy" alt=""><div><h2>O melhor você já faz. Agora mostre para todo mundo.</h2><p>A ferramenta abre em breve. A lista de espera vai funcionar pelo WhatsApp.</p><button class="bt gr" id="entrar">Quero usar a ferramenta</button><p role="status" id="aviso"></p></div></section></main>
+<section class="w fim" id="acesso"><img src="n/bolo-480.webp" srcset="n/bolo-480.webp 480w, n/bolo-800.webp 800w" sizes="(max-width:860px) 100vw, 62vw" width="800" height="666" loading="lazy" alt=""><div><h2>O melhor você já faz. Agora mostre para todo mundo.</h2><p>A ferramenta abre em breve. A lista de espera vai funcionar pelo WhatsApp.</p><button class="bt gr" id="entrar">Quero usar a ferramenta</button><p role="status" id="aviso"></p></div></section></main>
 <footer class="w">AtendFluxIA. Imagens ilustrativas.</footer>
 <script>{
 const $=i=>document.getElementById(i);
-const P=[['lasanha','Lasanha bolonhesa','70'],['bolo','Bolo de morango','95'],['escondidinho','Escondidinho','58'],['torta','Torta de limão','65']];
-$('pratos').innerHTML=P.map(([f,n],i)=>`<label><input type="radio" name="prato" id="p-${f}" value="${i}"${i?'':' checked'}><img src="n/${f}-original.webp" alt="">${n}</label>`).join('');
-let a=0;
+const B='n/',P=[['lasanha','Lasanha bolonhesa','70'],['bolo','Bolo de morango','95'],['escondidinho','Escondidinho','58'],['torta','Torta de limão','65']];
+$('pratos').innerHTML=P.map(([f,n],i)=>`<label><input type="radio" name="prato" id="p-${f}" value="${i}"${i?'':' checked'}><img src="${B+f}-foto.webp" width="330" height="330" loading="lazy" alt=""><span>${n}</span></label>`).join('');
+let a=0;const abas=[...document.querySelectorAll('.abas button')];
+abas.forEach((b,i)=>b.addEventListener('click',()=>{document.querySelector('.res').dataset.t=i;abas.forEach((x,j)=>x.setAttribute('aria-pressed',i===j))}));
 const pinta=()=>{
   const n=$('nome').value.trim()||'Seu produto',b=$('preco').value.replace(/[^\d.,]/g,''),p=b?'R$\u00a0'+b:'Valor';
   document.querySelectorAll('[data-v]').forEach(e=>e.textContent=e.dataset.v==='nome'?n:p);
   const m=Math.max(...n.split(/\s+/).map(x=>x.length));
   document.querySelector('.res .no').style.setProperty('--k',Math.min(1,18/Math.max(18,n.length),12/Math.max(12,m)));
   document.querySelector('.res .pr').style.fontSize=p.length>7?20*7/p.length+'cqw':'';
-  $('foto').src='n/'+P[a][0]+'.webp';
+  const f=B+P[a][0],F=$('foto');if(!F.src.endsWith(f+'-480.webp')){F.srcset=`${f}-480.webp 480w, ${f}-800.webp 800w`;F.src=f+'-480.webp'}
   $('itens').replaceChildren(...[a,...P.keys()].filter((x,i,l)=>l.indexOf(x)===i).map((x,i)=>{
     const l=document.createElement('li'),g=new Image,s=document.createElement('span'),v=document.createElement('b');
-    g.src='n/'+P[x][0]+'.webp';g.alt='';s.textContent=i?P[x][1]:n;v.textContent=i?'R$\u00a0'+P[x][2]:p;l.append(g,s,v);return l}));
+    g.src=B+P[x][0]+'-mini.webp';g.alt='';s.textContent=i?P[x][1]:n;v.textContent=i?'R$\u00a0'+P[x][2]:p;l.append(g,s,v);return l}));
   $('texto').textContent=`Olá! Estou aceitando encomendas de ${n}. 😋\n${b?`Sai por ${p}, feito em casa.`:'Me chame para saber o valor.'}\nQuer que eu separe para você?`;
 };
 $('pratos').addEventListener('change',e=>{a=+e.target.value;$('nome').value=P[a][1];$('preco').value=P[a][2];pinta()});
