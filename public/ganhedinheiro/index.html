@@ -12,7 +12,7 @@
 @font-face{font-family:Gloock;src:url(fontes/gloock.woff2) format('woff2');font-display:swap}@font-face{font-family:Figtree;src:url(fontes/figtree.woff2?v=4ba7d3d0) format('woff2');font-weight:300 900;font-display:swap}
 :root{color-scheme:dark;--preto:#0A0608;--grafite:#1A161A;--ameixa:#260F1C;--linha:#4A3340;--pink:#FF4F9A;--tit:#FF62A6;--vinho:#2A0415;--ouro:#F6C65B;--luz:#FFE9AE;--claro:#FFF6F1;--leve:#D3C2C8;
 --foil:linear-gradient(118deg,#D08F22,#F6C65B 20%,#FFF4CC 40%,#F9CF6C 56%,#DB9A2C 78%,#FFE7A6)}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+*{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--preto);color:var(--claro);font:400 18px/1.55 Figtree,Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Gloock,Arial;font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
 h1{font-size:clamp(41px,5.1vw,74px);color:var(--pink);background:linear-gradient(105deg,#FF8CC0,#FF4F9A 42%,#FF3A8E);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-bottom:.08em}
@@ -93,7 +93,7 @@ footer{padding-block:30px;font-size:15px;color:var(--leve)}
 .abas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:18px 0 16px;padding:5px;border-radius:99px;background:var(--preto)}.abas button{min-height:46px;border:0;border-radius:99px;background:none;color:var(--claro);font:700 16px Figtree,Arial;cursor:pointer}.abas [aria-pressed=true]{background:var(--pink);color:var(--vinho)}
 .res{grid-template-columns:minmax(0,1fr);margin-top:0}.res>div{display:none}.res[data-t="0"]>:nth-child(1),.res[data-t="1"]>:nth-child(2),.res[data-t="2"]>:nth-child(3){display:block;grid-row:auto}.res h3{display:none}.ad{aspect-ratio:1}
 .mos{gap:10px}.mos li,.mos li:nth-child(n){grid-column:span 6;height:auto;aspect-ratio:1;border-radius:18px}.mos b{left:14px;bottom:14px;font-size:25px}.ris ul{grid-template-columns:minmax(0,1fr);gap:28px}.ris s{font-size:clamp(26px,8vw,33px)}.ris p{margin-top:6px;font-size:18px}summary{font-size:19px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::after{animation:none!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){*,::after{animation:none!important;transition:none!important}}
 main>section{content-visibility:auto;contain-intrinsic-size:auto 1000px}</style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ico" viewBox="0 0 24 24"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v8h14v-8"/></symbol></svg>
 <header class="w"><b class="au">AtendFluxIA</b><a class="n" href="#como">Como funciona</a><a class="n" href="#duvidas">Dúvidas</a><a class="q" href="#acesso">Quero usar</a></header>
@@ -173,6 +173,8 @@ $('corte').addEventListener('input',e=>$('ad').style.setProperty('--x',e.target.
 $('enviar').addEventListener('click',async()=>{const t=$('texto').textContent,s=$('aviso1');s.textContent='';
   try{if(navigator.share){await navigator.share({text:t});return}}catch(e){if(e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(t);s.textContent='Texto copiado. Agora é só colar no WhatsApp.'}catch{s.textContent='Selecione o texto acima e copie.'}});
+// A foto final carrega logo depois da abertura, para já estar pronta quando o botão levar até ela.
+addEventListener('load',()=>setTimeout(()=>document.querySelector('.fim img').loading='eager',600));
 // Trocar por um link https://wa.me/NUMERO quando o número for definido.
 $('entrar').addEventListener('click',()=>$('aviso').textContent='A lista ainda não está aberta. Salve esta página e volte em breve.');
 }</script>
