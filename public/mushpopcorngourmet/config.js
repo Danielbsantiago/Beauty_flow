@@ -7,5 +7,5 @@ window.CFG = {
   checkout: 'https://pay.hotmart.com/U99201249J?off=2ay73kjc',
   preco: 'R$ 19,90',
   // Pixel da Meta, só números. Vazio = nenhuma medição.
-  pixel: '',
+  pixel: '928556858340036',
 };
