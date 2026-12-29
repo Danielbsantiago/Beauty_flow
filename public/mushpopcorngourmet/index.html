@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia da pipoca crocante | Mush Popcorn Gourmet</title>
+<meta name="description" content="Guia grátis: como fazer pipoca caramelizada que continua crocante depois de embalada.">
+<style>
+@font-face{font-family:Caprasimo;src:url(fontes/caprasimo.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(fontes/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light;--manteiga:#ffc72e;--tinta:#35110c;--vermelho:#b3201a;--claro:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--claro);color:var(--tinta);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,58px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{margin:0;font-size:19px}
+p{margin:0;max-width:62ch}a{color:inherit}
+.faixa{padding:clamp(32px,5vw,72px) max(5vw,18px)}.dentro{max-width:1160px;margin:auto}
+.topo{background:var(--manteiga)}
+.topo .dentro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.marca{font-weight:800;margin-bottom:22px}.sub{font-size:20px;margin:16px 0 0}
+.topo svg{display:block;width:100%;max-width:400px;margin:20px auto 0}
+form,.guia{background:var(--claro);padding:clamp(20px,3vw,32px);border-radius:18px;box-shadow:0 10px 0 rgba(53,17,12,.16)}
+form h2,.guia h2{font-size:28px;margin-bottom:14px}
+label{display:block;font-weight:700;margin-top:14px}
+input,select{width:100%;min-height:50px;margin-top:5px;padding:0 14px;font:inherit;font-size:17px;color:inherit;background:#fff;border:2px solid #a98a80;border-radius:10px}
+.aceite{display:flex;gap:10px;font-weight:400;font-size:15px;align-items:flex-start}
+.aceite input{width:24px;min-height:24px;height:24px;margin:0;flex:none;accent-color:var(--vermelho)}
+.pote{position:absolute;left:-9999px}
+.bt{display:block;width:100%;min-height:56px;margin-top:18px;padding:14px 20px;font:800 18px/1.3 Figtree,system-ui,sans-serif;text-align:center;text-decoration:none;color:#fff;background:var(--vermelho);border:0;border-radius:12px;cursor:pointer}
+.bt:hover{background:#8f1712}.bt:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid #1746c9;outline-offset:3px}
+#erro{margin-top:12px;font-weight:700;color:#a01610}#erro:empty{display:none}
+.guia ol{margin:0;padding-left:24px}.guia li{margin-top:9px}.guia .nota{margin-top:14px;font-size:15px}
+.aprende{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.aprende div{border-top:4px solid var(--manteiga);padding-top:14px}
+.curso{background:var(--vermelho);color:#fff}
+.curso .dentro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center}
+.curso p{margin-top:14px}.preco{font:400 64px/1 Caprasimo,Georgia,serif}
+.curso .bt{background:var(--manteiga);color:var(--tinta)}.curso .bt:hover{background:#ffd866}
+details{border-bottom:1px solid #d9c5bd;padding:16px 0}summary{font-weight:700;font-size:18px;cursor:pointer}details p{margin-top:8px}
+footer{background:var(--tinta);color:#fff;padding:28px max(5vw,18px) 100px;font-size:15px}
+#cookies{position:fixed;inset:auto 12px 12px;max-width:560px;margin:auto;padding:16px;background:#fff;border:2px solid var(--tinta);border-radius:14px;font-size:15px}
+#cookies div{display:flex;gap:10px;margin-top:10px}#cookies button{flex:1;min-height:44px;font:700 16px Figtree,sans-serif;color:var(--tinta);background:#fff;border:2px solid var(--tinta);border-radius:10px;cursor:pointer}
+[hidden]{display:none!important}
+@media(max-width:800px){.topo .dentro,.curso .dentro,.aprende{grid-template-columns:minmax(0,1fr)}.topo svg{max-width:230px;margin-top:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topo faixa"><div class="dentro">
+  <div>
+    <p class="marca">Mush Popcorn Gourmet</p>
+    <h1>Sua pipoca caramelizada murcha depois de pronta?</h1>
+    <p class="sub">Receba grátis o guia com 7 passos para ela continuar crocante depois de embalada.</p>
+    <svg viewBox="0 0 400 330" role="img" aria-label="Balde listrado cheio de pipoca caramelizada">
+      <ellipse cx="205" cy="312" rx="130" ry="13" fill="#d99a10"/>
+      <g id="graos"></g>
+      <clipPath id="b"><path d="M92 150H308L282 312H118Z"/></clipPath>
+      <g clip-path="url(#b)"><path fill="#fff" d="M80 140h240v180H80z"/>
+        <path fill="#b3201a" d="M92 140h31l15 180h-24zM154 140h31l5 180h-24zM216 140h31l-13 180h-24zM278 140h34l-28 180h-24z"/>
+        <path fill="#35110c" opacity=".14" d="M245 140h80v180h-95z"/></g>
+      <path fill="#fff" d="M86 142h228v16H86z"/><path fill="#35110c" opacity=".14" d="M245 142h69v16h-69z"/>
+    </svg>
+  </div>
+  <div id="cadastro">
+    <form id="f" novalidate>
+      <h2>Quero o guia grátis</h2>
+      <label for="nome">Seu nome<input id="nome" name="nome" autocomplete="given-name" maxlength="80" required></label>
+      <label for="email">Seu e-mail<input id="email" name="email" type="email" autocomplete="email" maxlength="120" required></label>
+      <label for="whatsapp">WhatsApp com DDD (opcional)<input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" maxlength="20"></label>
+      <label for="objetivo">Você quer fazer pipoca para<select id="objetivo" name="objetivo"><option value="vender">Vender</option><option value="familia">Família e festas</option><option value="ja-vendo">Já vendo e quero melhorar</option></select></label>
+      <div class="pote" aria-hidden="true"><label>Não preencha<input name="site" tabindex="-1" autocomplete="off"></label></div>
+      <label class="aceite" for="aceite"><input id="aceite" name="aceite" type="checkbox" value="sim" required><span>Aceito receber o guia, receitas e ofertas da Mush. Posso sair quando quiser. <a href="privacidade.html">Privacidade</a></span></label>
+      <p id="erro" role="alert"></p>
+      <button class="bt" id="enviar">Ver o guia agora</button>
+    </form>
+    <section class="guia" id="guia" tabindex="-1" hidden>
+      <h2>7 passos para a pipoca não murchar</h2>
+      <ol>
+        <li>Estoure o milho e deixe o vapor sair. Pipoca úmida amolece.</li>
+        <li>Retire os grãos que não estouraram.</li>
+        <li>Cozinhe a calda até cerca de 150 °C. Abaixo disso, ela fica puxenta.</li>
+        <li>Misture rápido, até cobrir tudo com uma camada fina.</li>
+        <li>Espalhe em uma assadeira e leve ao forno a 120 °C por 45 minutos, mexendo a cada 15.</li>
+        <li>Espere esfriar por completo antes de embalar.</li>
+        <li>Feche bem, em embalagem que não deixe entrar ar.</li>
+      </ol>
+      <p class="nota"><strong>Cuidado:</strong> calda quente queima. Deixe crianças longe do fogão.</p>
+      <a class="bt compra" data-pos="guia">Conhecer o curso completo</a>
+    </section>
+  </div>
+</div></header>
+
+<main>
+<section class="faixa"><div class="dentro">
+  <h2>No curso, você aprende o processo completo</h2>
+  <div class="aprende">
+    <div><h3>Estourar do jeito certo</h3><p>O preparo da pipoca antes de receber a cobertura.</p></div>
+    <div><h3>Acertar o caramelo</h3><p>O ponto da calda, explicado passo a passo.</p></div>
+    <div><h3>Variar os sabores</h3><p>Receitas do caramelo salgado ao chocolate trufado.</p></div>
+  </div>
+</div></section>
+<section class="curso faixa"><div class="dentro">
+  <div><h2>Curso de Pipocas Gourmet da Mush</h2><p>Assista pelo celular, no seu ritmo. O acesso chega no e-mail usado na compra, e você tem 7 dias para pedir reembolso.</p></div>
+  <div><p class="preco" id="preco"></p><a class="bt compra" data-pos="oferta">Quero fazer o curso</a></div>
+</div></section>
+<section class="faixa"><div class="dentro">
+  <h2>Dúvidas comuns</h2>
+  <details><summary>O guia é grátis mesmo?</summary><p>Sim. Ele aparece aqui na página assim que você se cadastra.</p></details>
+  <details><summary>Preciso saber cozinhar?</summary><p>Não. O curso começa do preparo básico da pipoca.</p></details>
+  <details><summary>Vou ganhar dinheiro com isso?</summary><p>O curso ensina as receitas. Quanto você vende depende do seu trabalho, do preço e da sua região.</p></details>
+  <details><summary>Como recebo o curso?</summary><p>A Hotmart envia o acesso para o e-mail da compra. Confira se digitou certo e guarde esse e-mail.</p></details>
+</div></section>
+</main>
+<footer><div class="dentro">Mush Popcorn Gourmet. <a href="privacidade.html">Privacidade</a></div></footer>
+<aside id="cookies" aria-label="Cookies" hidden>Podemos usar cookies para saber quais anúncios funcionam?<div><button id="nao">Não</button><button id="sim">Sim</button></div></aside>
+
+<script src="config.js"></script>
+<script>
+{
+const $ = (i) => document.getElementById(i), C = window.CFG || {};
+// Pipocas do desenho
+const g = [[120,128,30],[165,112,34],[215,106,36],[262,116,33],[292,134,24],[142,82,27],[190,66,31],[240,72,29],[214,34,25],[98,54,17],[312,66,18],[280,30,15],[140,28,16]];
+$('graos').innerHTML = g.map(([x, y, r], i) => {
+  const c = i % 3 === 1 ? ['#fff6dc', '#ecd49a'] : ['#e08a1e', '#a9560d'], b = (a, d, k, f) => `<circle cx="${x + r * a}" cy="${y + r * d}" r="${r * k}" fill="${f}"/>`;
+  return b(.12, .3, .8, c[1]) + b(-.42, .05, .55, c[0]) + b(.4, .02, .55, c[0]) + b(0, -.38, .58, c[0]) + b(0, .12, .5, c[0]) + b(-.12, -.5, .17, '#fff');
+}).join('');
+
+// Origem do anúncio: segue para a planilha e para a Hotmart
+const q = new URLSearchParams(location.search), u = (k) => (q.get(k) || '').slice(0, 80);
+const origem = { origem: u('utm_source'), midia: u('utm_medium'), campanha: u('utm_campaign'), anuncio: u('utm_content') };
+const link = new URL(C.checkout), sck = Object.values(origem).filter(Boolean).join('|');
+if (sck) link.searchParams.set('sck', sck);
+$('preco').textContent = C.preco || '';
+
+// Pixel: só com ID configurado e com aceite
+const medir = (ev, d) => window.fbq && fbq('track', ev, d);
+const ligar = () => {
+  if (window.fbq) return;
+  const n = window.fbq = function () { n.callMethod ? n.callMethod(...arguments) : n.queue.push(arguments); };
+  n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+  const s = document.createElement('script'); s.async = true; s.src = 'https://connect.facebook.net/en_US/fbevents.js'; document.head.append(s);
+  fbq('init', C.pixel); fbq('track', 'PageView');
+};
+const ler = () => { try { return localStorage.getItem('cookies'); } catch { return null; } };
+const responder = (v) => { try { localStorage.setItem('cookies', v); } catch {} $('cookies').hidden = true; if (v === 'sim') ligar(); };
+if (/^\d+$/.test(C.pixel || '')) { if (ler() === 'sim') ligar(); else if (!ler()) $('cookies').hidden = false; }
+$('sim').onclick = () => responder('sim'); $('nao').onclick = () => responder('nao');
+
+document.querySelectorAll('.compra').forEach((a) => { a.href = link; a.onclick = () => medir('InitiateCheckout', { content_name: a.dataset.pos }); });
+
+$('f').onsubmit = async (e) => {
+  e.preventDefault();
+  const f = e.target, erro = (m, c) => { $('erro').textContent = m; c && $(c).focus(); };
+  erro('');
+  if (!f.nome.value.trim()) return erro('Escreva seu nome.', 'nome');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) return erro('Confira o e-mail.', 'email');
+  const z = f.whatsapp.value.replace(/\D/g, '');
+  if (z && (z.length < 10 || z.length > 13)) return erro('Confira o WhatsApp com DDD ou deixe em branco.', 'whatsapp');
+  if (!f.aceite.checked) return erro('Marque o aceite para receber o guia.', 'aceite');
+  if (!C.destinoLeads) return erro('O cadastro ainda não está ligado. Tente mais tarde.');
+  const d = new URLSearchParams(new FormData(f));
+  for (const k in origem) d.set(k, origem[k]);
+  d.set('email', f.email.value.trim()); d.set('whatsapp', z);
+  $('enviar').disabled = true; $('enviar').textContent = 'Enviando...';
+  try {
+    const r = await fetch(C.destinoLeads, { method: 'POST', body: d });
+    if (!r.ok || !(await r.json()).ok) throw 0;
+    medir('Lead'); f.hidden = true; $('guia').hidden = false; $('guia').focus();
+  } catch { erro('Não conseguimos salvar. Confira a internet e tente de novo.'); }
+  $('enviar').disabled = false; $('enviar').textContent = 'Ver o guia agora';
+};
+}
+</script>
+</body>
+</html>
