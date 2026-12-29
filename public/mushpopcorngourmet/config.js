@@ -1,4 +1,4 @@
-// ÚNICO arquivo para editar.
+// ÚNICO arquivo para editar. Ao mudar, aumente o número de config.js?v= no fim do index.html (o site guarda cópia por 4 horas).
 window.CFG = {
   // Endereço do Google Apps Script que grava os cadastros na planilha (termina em /exec).
   // Vazio = o formulário avisa que ainda não está ligado e não finge que salvou.
